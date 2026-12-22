@@ -1,0 +1,11 @@
+frase= str(input('digite seu nome completo: ')).strip()
+ma= frase.upper()
+mi= frase.lower()
+co= len(frase)
+di= frase.split()
+n1= di[0]
+n2= len(n1)
+print(f'seu nome escrito em maiusculas: {ma}')
+print(f'seu nome escrito em minusculas: {mi}')
+print(f'quantidade de Letras no seu nome: {co}')
+print(f'quantidade de Letras no nome: {n1} é {n2}')
